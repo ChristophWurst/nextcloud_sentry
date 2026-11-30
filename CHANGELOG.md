@@ -1,3 +1,12 @@
+## [8.21.1](https://github.com/ChristophWurst/nextcloud_sentry/compare/v8.21.0...v8.21.1) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** update dependency nyholm/psr7 to ^1.8.3 ([#868](https://github.com/ChristophWurst/nextcloud_sentry/issues/868)) ([56efd80](https://github.com/ChristophWurst/nextcloud_sentry/commit/56efd8090e1b7d43d3b7849dfa6ee0425eac6eff))
+
+
+
 # [8.21.0](https://github.com/ChristophWurst/nextcloud_sentry/compare/v8.20.0...v8.21.0) (2026-11-09)
 
 
