@@ -1,4 +1,4 @@
-/* global OC, oc_config */
+/* global OC */
 
 /**
  * @copyright 2018 Christoph Wurst <christoph@winzerhof-wurst.at>
@@ -53,7 +53,7 @@ try {
 		}
 
 		if (typeof OC.config.version !== 'undefined') {
-			config.release = oc_config.version
+			config.release = OC.config.version
 		}
 
 		Sentry.init(config)
