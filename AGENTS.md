@@ -81,6 +81,7 @@ composer run test:integration:dev -- --filter testInitialization tests/Integrati
 #### File Header
 
 Every PHP file must start with:
+
 1. `<?php` opening tag
 2. Blank line
 3. `declare(strict_types=1);`
@@ -147,7 +148,7 @@ Every PHP file must start with:
 - ES module syntax (`import`/`export`).
 - No TypeScript; plain `.js` files.
 - JSDoc comments for license headers.
-- Global declarations at top of file: `/* global OC, oc_config */`
+- Global declarations at top of file: `/* global OC */`
 - Nextcloud libraries: `@nextcloud/auth`, `@nextcloud/initial-state`, `@nextcloud/logger`.
 - Sentry initialized via `@sentry/browser`.
 - Nullish coalescing assignment (`??=`) is used.
@@ -178,6 +179,7 @@ src/
 ## CI/CD
 
 GitHub Actions workflows (`.github/workflows/`):
+
 - `test.yml` - PHPUnit unit + integration tests (PHP 8.1-8.5, Nextcloud stable32/33/master)
 - `static-analysis.yml` - Psalm
 - `lint.yml` - PHP syntax lint (PHP 8.0-8.5)
