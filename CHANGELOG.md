@@ -1,3 +1,12 @@
+## [8.21.2](https://github.com/ChristophWurst/nextcloud_sentry/compare/v8.21.1...v8.21.2) (2026-12-02)
+
+
+### Bug Fixes
+
+* read release version from OC.config instead of legacy oc_config global ([8b92412](https://github.com/ChristophWurst/nextcloud_sentry/commit/8b9241229e398ac73e109da19f46a2322926cbac))
+
+
+
 ## [8.21.1](https://github.com/ChristophWurst/nextcloud_sentry/compare/v8.21.0...v8.21.1) (2026-11-30)
 
 
