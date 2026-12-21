@@ -1,3 +1,12 @@
+## [8.21.3](https://github.com/ChristophWurst/nextcloud_sentry/compare/v8.21.2...v8.21.3) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @sentry/browser to ^10.78.2 ([#876](https://github.com/ChristophWurst/nextcloud_sentry/issues/876)) ([1547fd4](https://github.com/ChristophWurst/nextcloud_sentry/commit/1547fd48c4e73a99521ed46196ddff48f3feca11))
+
+
+
 ## [8.21.2](https://github.com/ChristophWurst/nextcloud_sentry/compare/v8.21.1...v8.21.2) (2026-12-02)
 
 
